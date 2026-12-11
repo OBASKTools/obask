@@ -59,7 +59,7 @@
 4. Customize your configs:
 
     **Mandatory:**
-    - `config/collectdata/vfb_fullontologies.txt`
+    - `config/collectdata/obask_fullontologies.txt`
     - `config/prod/neo4j2owl_config.yaml` (see [neo4j2owl configuration](https://github.com/VirtualFlyBrain/neo4j2owl#configuration-of-neo4j2owl))
     
     **Advanced:**
@@ -112,5 +112,5 @@ Caused by: org.semanticweb.owlapi.manchestersyntax.renderer.ParserException: Enc
  	inverse
  	not
 ```
-This error indicates that the mentioned entity (in this case `RO_0002100`) is used in the `config/prod/neo4j2owl_config.yaml`, but it could not be found in any of the input ontologies (`config/collectdata/vfb_fullontologies.txt`). Problem in this case is a typographical error: `RO_0002100` should be used in its curie form `RO:0002100` in the `config/prod/neo4j2owl_config.yaml`.
+This error indicates that the mentioned entity (in this case `RO_0002100`) is used in the `config/prod/neo4j2owl_config.yaml`, but it could not be found in any of the input ontologies (`config/collectdata/obask_fullontologies.txt`). Problem in this case is a typographical error: `RO_0002100` should be used in its curie form `RO:0002100` in the `config/prod/neo4j2owl_config.yaml`.
 
