@@ -21,7 +21,7 @@ OBASK is packed with features designed to simplify the process of building searc
 
 #### Example Configuration File:
 
-Input ontology file (owl, see [fullontologies.txt](https://github.com/OBASKTools/obask/blob/main/config/collectdata/vfb_fullontologies.txt))
+Input ontology file (owl, see [fullontologies.txt](https://github.com/OBASKTools/obask/blob/main/config/collectdata/obask_fullontologies.txt))
 ```txt
 http://purl.obolibrary.org/obo/cl.owl
 https://purl.obolibrary.org/obo/go/extensions/go-plus.owl
